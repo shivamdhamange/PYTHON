@@ -82,3 +82,5 @@ for i in t:
         c = c + 1
 
 print(c)
+
+
